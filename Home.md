@@ -1,4 +1,4 @@
-# Анализ алгоритмов ![Build Status](https://gitlab.com/iu7/Analysis-of-Algorithms/badges/master/pipeline.svg)
+# Анализ алгоритмов
 
 ### Лабораторные работы
 
